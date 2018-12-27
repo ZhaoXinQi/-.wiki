@@ -1,5 +1,6 @@
 VPN Gate[VPN Gate](http://www.vpngate.net/cn/) <br>
 逗比根据地：[逗比根据地](https://doub.io/)<br>
+镜像: [逗比](https://doubmirror.cf/939koj07-2.html) <br>
 编程随想博客[编程随想](program-think.blogspot.com)<br>
 编程随想Github [编程随想Github](https://github.com/programthink)<br>
 关于ssr的网站 [神代綺凜](https://lolico.moe/) [神代綺凜收藏的ssr/ss](https://github.com/Tsuk1ko/SS-and-SSR-Collection/blob/master/README.md)<br>
