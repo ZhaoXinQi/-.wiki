@@ -3,7 +3,7 @@
 我只是做一个记录,防止丢失在网络找不到
 
 ## 部署完vps服务器
-这是2.0的脚本
+这是2.0的脚本<br>
   ` wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubiBackup/doubi/master/ssr.sh && chmod +x ssr.sh && bash ssr.sh `
 执行完脚本就按照提示往下执行就可以完成<br>
 运行脚本<br>
